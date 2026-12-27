@@ -6,6 +6,7 @@
   <title>Download TigerVtype for Windows</title>
   <meta name="description" content="Download the TigerVtype Windows installer after verifying your name and email." />
   <meta name="robots" content="index,follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="canonical" href="https://sujanchandray.github.io/tigervtype-site/download.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Download TigerVtype for Windows" />
@@ -42,9 +43,9 @@
 
       <form class="download-gate" id="gate-step-1" novalidate>
         <label for="gate-name">Full name</label>
-        <input id="gate-name" name="name" type="text" autocomplete="name" required />
+        <input id="gate-name" name="name" type="text" autocomplete="name" maxlength="120" required />
         <label for="gate-email">Email address</label>
-        <input id="gate-email" name="email" type="email" autocomplete="email" required />
+        <input id="gate-email" name="email" type="email" autocomplete="email" maxlength="254" required />
         <div id="gate-turnstile" class="gate-turnstile"></div>
         <button class="btn primary" type="submit" id="gate-continue">Continue</button>
       </form>

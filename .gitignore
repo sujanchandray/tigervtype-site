@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.dev.vars
+.dev.vars.txt
+**/.dev.vars
+**/.dev.vars.txt
+*.pem
+*.key
+workers/**/.wrangler/
+workers/**/node_modules/
